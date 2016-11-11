@@ -1,5 +1,7 @@
-
 ## Libraries 3D
+
+[comparation](http://buildnewgames.com/physics-engines-comparison/)
+
 * [JigLibJS](https://github.com/supereggbert/JigLibJS) - port of JigLib to JS
 * [JigLibJS2](http://brokstuk.com/jiglibjs2/) - another port of JigLib to JS
 * [ammo.js](https://github.com/kripken/ammo.js) - port of Bullet to JS
