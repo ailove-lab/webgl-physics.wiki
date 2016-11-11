@@ -1,6 +1,7 @@
 
 ## Libraries 3D
-* [JigLibJS](http://brokstuk.com/jiglibjs2/) - port of JigLib to JS
+* [JigLibJS](https://github.com/supereggbert/JigLibJS) - port of JigLib to JS
+* [JigLibJS2](http://brokstuk.com/jiglibjs2/) - port of JigLib to JS
 * [ammo.js](https://github.com/kripken/ammo.js) - port of Bullet to JS
 * [bulletjs](http://code.google.com/p/bulletjs/) - port of parts of the Java library JBullet(<http://jbullet.advel.cz/>)
 * [cannon.js](https://github.com/schteppe/cannon.js)
